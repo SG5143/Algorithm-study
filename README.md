@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-172-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-173-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -18,7 +18,7 @@
 | [Array](#array) | 배열 순회 · 탐색 · 행렬 연산 | 15 |
 | [String](#string) | 문자열 처리 · 파싱 | 21 |
 | [Hash](#hash) | Map · Set · 빈도 집계 | 20 |
-| [Stack](#stack) | 스택 · 단조 스택 | 9 |
+| [Stack](#stack) | 스택 · 단조 스택 | 10 |
 | [Queue](#queue) | 큐 · 순차 처리 · 캐시 | 6 |
 | [Heap](#heap) | 우선순위 큐 | 3 |
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **165개 문제 · 중복 풀이 포함** | **172** |
+| **합계** | **166개 문제 · 중복 풀이 포함** | **173** |
 
 ---
 
@@ -125,17 +125,18 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 
 스택 · 단조 스택 · [폴더 열기](src/Stack/)
 
-| # | Problem | 원문 | Note |
-| :---: | :--- | :---: | :--- |
-| 01 | [12909 · 올바른 괄호](src/Stack/Sol_12909.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12909) |  |
-| 02 | [12973 · 짝지어 제거하기](src/Stack/Sol_12973.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12973) |  |
-| 03 | [42584 · 주식가격](src/Stack/Sol_42584.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42584) | 단조 스택 |
-| 04 | [64061 · 크레인 인형뽑기 게임](src/Stack/Sol_64061.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/64061) |  |
-| 05 | [76502 · 괄호 회전하기](src/Stack/Sol_76502.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/76502) |  |
-| 06 | [77886 · 110 옮기기](src/Stack/Sol_77886.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/77886) | 스택 방식으로 110 추출 |
-| 07 | [131704 · 택배상자](src/Stack/Sol_131704.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/131704) |  |
-| 08 | [133502 · 햄버거 만들기](src/Stack/Sol_133502.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/133502) |  |
-| 09 | [154539 · 뒤에 있는 큰 수 찾기](src/Stack/Sol_154539.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154539) | 단조 스택 |
+| # | Problem | 원문 | Note           |
+| :---: | :--- | :---: |:---------------|
+| 01 | [12909 · 올바른 괄호](src/Stack/Sol_12909.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12909) |                |
+| 02 | [12973 · 짝지어 제거하기](src/Stack/Sol_12973.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12973) |                |
+| 03 | [42584 · 주식가격](src/Stack/Sol_42584.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42584) | 단조 스택          |
+| 04 | [42883 · 큰 수 만들기](src/Stack/Sol_42883.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42883) | 단조 스택          |
+| 05 | [64061 · 크레인 인형뽑기 게임](src/Stack/Sol_64061.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/64061) |                |
+| 06 | [76502 · 괄호 회전하기](src/Stack/Sol_76502.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/76502) |                |
+| 07 | [77886 · 110 옮기기](src/Stack/Sol_77886.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/77886) | 스택 방식으로 110 추출 |
+| 08 | [131704 · 택배상자](src/Stack/Sol_131704.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/131704) |                |
+| 09 | [133502 · 햄버거 만들기](src/Stack/Sol_133502.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/133502) |                |
+| 10 | [154539 · 뒤에 있는 큰 수 찾기](src/Stack/Sol_154539.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154539) | 단조 스택          |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
