@@ -3,12 +3,12 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-165-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-166-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
 
-🔍 **문제명**을 클릭하면 Java 코드를, **문제**를 클릭하면 프로그래머스·백준 원문을 볼 수 있습니다.<br>
+🔍 **문제명**을 클릭하면 Java 코드를, **문제**를 클릭하면 문제 원문을 볼 수 있습니다.<br>
 ⌨️ `Ctrl + F` / `⌘ + F`로 문제 번호나 이름을 검색할 수 있습니다.  
 
 ## 📚 유형별 바로가기
@@ -17,7 +17,7 @@
 | :--- | :--- | ---: |
 | [Array](#array) | 배열 순회 · 탐색 · 행렬 연산 | 15 |
 | [String](#string) | 문자열 처리 · 파싱 | 21 |
-| [Hash](#hash) | Map · Set · 빈도 집계 | 19 |
+| [Hash](#hash) | Map · Set · 빈도 집계 | 20 |
 | [Stack](#stack) | 스택 · 단조 스택 | 9 |
 | [Queue](#queue) | 큐 · 순차 처리 · 캐시 | 6 |
 | [Heap](#heap) | 우선순위 큐 | 3 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 19 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **159개 문제 · 중복 풀이 포함** | **165** |
+| **합계** | **160개 문제 · 중복 풀이 포함** | **166** |
 
 ---
 
@@ -117,6 +117,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 17 | [160586 · 대충 만든 자판](src/Hash/Sol_160586.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/160586) |  |
 | 18 | [176963 · 추억 점수](src/Hash/Sol_176963.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/176963) |  |
 | 19 | [178871 · 달리기 경주](src/Hash/Sol_178871.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/178871) |  |
+| 20 | [468370 · 중요한 단어를 스포 방지](src/Hash/Sol_468370.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468370) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
