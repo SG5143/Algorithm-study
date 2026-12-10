@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-167-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-168-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -32,9 +32,9 @@
 | [BruteForce](#bruteforce) | 완전 탐색 | 7 |
 | [Recursion](#recursion) | 재귀 | 1 |
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
-| [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 19 |
+| [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **161개 문제 · 중복 풀이 포함** | **167** |
+| **합계** | **162개 문제 · 중복 풀이 포함** | **168** |
 
 ---
 
@@ -346,6 +346,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 17 | [136798 · 기사단원의 무기](src/Math/Sol_136798.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/136798) |  |
 | 18 | [340205 · \[PCCE 기출문제\] 4번 / 저축](src/Math/Sol_340205.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340205) |  |
 | 19 | [340206 · \[PCCE 기출문제\] 3번 / 수 나누기](src/Math/Sol_340206.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340206) |  |
+| 20 | [468371 · 노란불 신호등](src/Math/Sol_468371.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | GCD·LCM으로 반복 주기 계산 + 시간 완전 탐색 |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
