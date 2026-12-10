@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-168-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-169-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -23,7 +23,7 @@
 | [Heap](#heap) | 우선순위 큐 | 3 |
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
 | [Greedy](#greedy) | 탐욕법 | 11 |
-| [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 9 |
+| [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 10 |
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 3 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 6 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **162개 문제 · 중복 풀이 포함** | **168** |
+| **합계** | **163개 문제 · 중복 풀이 포함** | **169** |
 
 ---
 
@@ -210,17 +210,18 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 
 깊이 우선 탐색 · 백트래킹 · [폴더 열기](src/DFS/)
 
-| # | Problem | 원문 | Note |
-| :---: | :--- | :---: | :--- |
+| # | Problem | 원문 | Note                   |
+| :---: | :--- | :---: |:-----------------------|
 | 01 | [백준 15591 · MooTube (Silver)](src/DFS/beakjoon_15591.java) | [문제](https://www.acmicpc.net/problem/15591) | DFS · 가중치 조건에 따른 트리 탐색 |
-| 02 | [43105 · 정수 삼각형](src/DFS/Sol_43105_X.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43105) | DFS로 모든 경로 탐색 · 비교 풀이 |
-| 03 | [43165 · 타겟 넘버](src/DFS/Sol_43165.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | DFS |
-| 04 | [43165 · 타겟 넘버](src/DFS/Sol_43165_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | DFS · 재귀 반환값 합산 |
-| 05 | [86971 · 전력망을 둘로 나누기](src/DFS/Sol_86971.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86971) |  |
-| 06 | [87946 · 피로도](src/DFS/Sol_87946.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87946) |  |
-| 07 | [154540 · 무인도 여행](src/DFS/Sol_154540_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | DFS로 연결 영역 탐색 |
-| 08 | [258709 · 주사위 고르기](src/DFS/Sol_258709.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258709) | 조합 탐색 + 이분 탐색 |
-| 09 | [388353 · 지게차와 크레인](src/DFS/Sol_388353.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388353) |  |
+| 02 | [43105 · 정수 삼각형](src/DFS/Sol_43105_X.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43105) | DFS로 모든 경로 탐색 · 비교 풀이  |
+| 03 | [43165 · 타겟 넘버](src/DFS/Sol_43165.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | DFS                    |
+| 04 | [43165 · 타겟 넘버](src/DFS/Sol_43165_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | DFS · 재귀 반환값 합산        |
+| 05 | [86971 · 전력망을 둘로 나누기](src/DFS/Sol_86971.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86971) |                        |
+| 06 | [87946 · 피로도](src/DFS/Sol_87946.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87946) |                        |
+| 07 | [154540 · 무인도 여행](src/DFS/Sol_154540_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | DFS로 연결 영역 탐색          |
+| 08 | [258709 · 주사위 고르기](src/DFS/Sol_258709.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258709) | 조합 탐색 + 이분 탐색          |
+| 09 | [388353 · 지게차와 크레인](src/DFS/Sol_388353.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388353) |                        |
+| 10 | [468372 · 리프 노드 수 최대화](src/DFS/Sol_468372.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) |                        |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
