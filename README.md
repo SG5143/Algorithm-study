@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-171-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-172-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -22,7 +22,7 @@
 | [Queue](#queue) | 큐 · 순차 처리 · 캐시 | 6 |
 | [Heap](#heap) | 우선순위 큐 | 3 |
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
-| [Greedy](#greedy) | 탐욕법 | 11 |
+| [Greedy](#greedy) | 탐욕법 | 12 |
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 11 |
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 3 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 6 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **164개 문제 · 중복 풀이 포함** | **171** |
+| **합계** | **165개 문제 · 중복 풀이 포함** | **172** |
 
 ---
 
@@ -200,9 +200,10 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 06 | [42885 · 구명보트](src/Greedy/Sol_42885.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42885) | 정렬 + 투 포인터 |
 | 07 | [86491 · 최소직사각형](src/Greedy/Sol_86491.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86491) |  |
 | 08 | [138476 · 귤 고르기](src/Greedy/Sol_138476.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/138476) |  |
-| 09 | [161989 · 덧칠하기](src/Greedy/Sol_161989.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/161989) |  |
-| 10 | [181188 · 요격 시스템](src/Greedy/Sol_181188.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/181188) |  |
-| 11 | [389479 · 서버 증설 횟수](src/Greedy/Sol_389479.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/389479) |  |
+| 09 | [148653 · 마법의 엘리베이터](src/Greedy/Sol_148653.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/148653) |  |
+| 10 | [161989 · 덧칠하기](src/Greedy/Sol_161989.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/161989) |  |
+| 11 | [181188 · 요격 시스템](src/Greedy/Sol_181188.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/181188) |  |
+| 12 | [389479 · 서버 증설 횟수](src/Greedy/Sol_389479.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/389479) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
