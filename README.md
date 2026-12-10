@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-166-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-167-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -26,7 +26,7 @@
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 9 |
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 3 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 6 |
-| [Tree](#tree) | 이진 트리 구성 · 검증 | 2 |
+| [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
 | [BinarySearch](#binarysearch) | 이분 탐색 | 1 |
 | [TwoPointers](#twopointers) | 투 포인터 | 1 |
 | [BruteForce](#bruteforce) | 완전 탐색 | 7 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 19 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **160개 문제 · 중복 풀이 포함** | **166** |
+| **합계** | **161개 문제 · 중복 풀이 포함** | **167** |
 
 ---
 
@@ -253,12 +253,13 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 
 ## Tree
 
-이진 트리 구성 · 검증 · [폴더 열기](src/Tree/)
+트리 구성 · 검증 · 정렬 맵 · [폴더 열기](src/Tree/)
 
 | # | Problem | 원문 | Note |
 | :---: | :--- | :---: | :--- |
-| 01 | [42892 · 길 찾기 게임](src/Tree/Sol_42892.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42892) |  |
-| 02 | [150367 · 표현 가능한 이진트리](src/Tree/Sol_150367.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/150367) |  |
+| 01 | [42628 · 이중우선순위큐](src/Tree/Sol_42628.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42628) | TreeMap으로 최솟값·최댓값 및 중복 개수 관리 |
+| 02 | [42892 · 길 찾기 게임](src/Tree/Sol_42892.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42892) |  |
+| 03 | [150367 · 표현 가능한 이진트리](src/Tree/Sol_150367.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/150367) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
