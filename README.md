@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-169-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-170-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -27,14 +27,14 @@
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 3 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 6 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
-| [BinarySearch](#binarysearch) | 이분 탐색 | 1 |
+| [BinarySearch](#binarysearch) | 이분 탐색 | 2 |
 | [TwoPointers](#twopointers) | 투 포인터 | 1 |
 | [BruteForce](#bruteforce) | 완전 탐색 | 7 |
 | [Recursion](#recursion) | 재귀 | 1 |
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **163개 문제 · 중복 풀이 포함** | **169** |
+| **합계** | **163개 문제 · 중복 풀이 포함** | **170** |
 
 ---
 
@@ -221,7 +221,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 07 | [154540 · 무인도 여행](src/DFS/Sol_154540_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | DFS로 연결 영역 탐색          |
 | 08 | [258709 · 주사위 고르기](src/DFS/Sol_258709.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258709) | 조합 탐색 + 이분 탐색          |
 | 09 | [388353 · 지게차와 크레인](src/DFS/Sol_388353.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388353) |                        |
-| 10 | [468372 · 리프 노드 수 최대화](src/DFS/Sol_468372.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) |                        |
+| 10 | [468372 · 리프 노드 수 최대화](src/DFS/Sol_468372.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) | DFS · [다른 풀이](src/BinarySearch/Sol_468372_1.java) |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
@@ -271,6 +271,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | # | Problem | 원문 | Note |
 | :---: | :--- | :---: | :--- |
 | 01 | [86053 · 금과 은 운반하기](src/BinarySearch/Sol_86053.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86053) | 매개변수 탐색 |
+| 02 | [468372 · 리프 노드 수 최대화](src/BinarySearch/Sol_468372_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) | 2분배 깊이 열거 + 3분배로 넘길 노드 수 이분 탐색 · [DFS 풀이](src/DFS/Sol_468372.java) |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
