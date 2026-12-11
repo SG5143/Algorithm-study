@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-174-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-175-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -33,8 +33,8 @@
 | [Recursion](#recursion) | 재귀 | 1 |
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
-| [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 18 |
-| **합계** | **167개 문제 · 중복 풀이 포함** | **174** |
+| [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
+| **합계** | **168개 문제 · 중복 풀이 포함** | **175** |
 
 ---
 
@@ -360,26 +360,27 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 
 규칙 구현 · 상태 변화 시뮬레이션 · [폴더 열기](src/Simulation/)
 
-| # | Problem | 원문 | Note |
-| :---: | :--- | :---: | :--- |
-| 01 | [12901 · 2016년](src/Simulation/Sol_12901.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12901) |  |
-| 02 | [12943 · 콜라츠 추측](src/Simulation/Sol_12943.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12943) |  |
-| 03 | [12969 · 직사각형 별찍기](src/Simulation/Sol_12969.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12969) |  |
-| 04 | [12985 · 예상 대진표](src/Simulation/Sol_12985.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12985) |  |
-| 05 | [17679 · \[1차\] 프렌즈4블록](src/Simulation/Sol_17679.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/17679) |  |
-| 06 | [49994 · 방문 길이](src/Simulation/Sol_49994.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/49994) |  |
-| 07 | [67256 · 키패드 누르기](src/Simulation/Sol_67256.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | 좌표와 맨해튼 거리 |
-| 08 | [67256 · 키패드 누르기](src/Simulation/Sol_67256_d.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | 좌표와 맨해튼 거리 · 다른 풀이 |
-| 09 | [68645 · 삼각 달팽이](src/Simulation/Sol_68645.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/68645) |  |
-| 10 | [132267 · 콜라 문제](src/Simulation/Sol_132267.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/132267) |  |
-| 11 | [150370 · 개인정보 수집 유효기간](src/Simulation/Sol_150370.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/150370) |  |
-| 12 | [172928 · 공원 산책](src/Simulation/Sol_172928.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/172928) |  |
-| 13 | [250137 · \[PCCP 기출문제\] 1번 / 붕대 감기](src/Simulation/Sol_250137.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/250137) |  |
-| 14 | [258712 · 가장 많이 받은 선물](src/Simulation/Sol_258712.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258712) |  |
-| 15 | [340199 · \[PCCE 기출문제\] 9번 / 지폐 접기](src/Simulation/Sol_340199.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340199) |  |
-| 16 | [340213 · \[PCCP 기출문제\] 1번 / 동영상 재생기](src/Simulation/Sol_340213.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340213) |  |
-| 17 | [388351 · 유연근무제](src/Simulation/Sol_388351.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) |  |
-| 18 | [389478 · 택배 상자 꺼내기](src/Simulation/Sol_389478.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/389478) |  |
+| # | Problem | 원문 | Note                   |
+| :---: | :--- | :---: |:-----------------------|
+| 01 | [12901 · 2016년](src/Simulation/Sol_12901.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12901) |                        |
+| 02 | [12943 · 콜라츠 추측](src/Simulation/Sol_12943.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12943) |                        |
+| 03 | [12969 · 직사각형 별찍기](src/Simulation/Sol_12969.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12969) |                        |
+| 04 | [12985 · 예상 대진표](src/Simulation/Sol_12985.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12985) |                        |
+| 05 | [17679 · \[1차\] 프렌즈4블록](src/Simulation/Sol_17679.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/17679) |                        |
+| 06 | [49994 · 방문 길이](src/Simulation/Sol_49994.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/49994) |                        |
+| 07 | [67256 · 키패드 누르기](src/Simulation/Sol_67256.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | 좌표와 맨해튼 거리             |
+| 08 | [67256 · 키패드 누르기](src/Simulation/Sol_67256_d.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/67256) | 좌표와 맨해튼 거리 · 다른 풀이     |
+| 09 | [68645 · 삼각 달팽이](src/Simulation/Sol_68645.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/68645) |                        |
+| 10 | [132267 · 콜라 문제](src/Simulation/Sol_132267.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/132267) |                        |
+| 11 | [150370 · 개인정보 수집 유효기간](src/Simulation/Sol_150370.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/150370) |                        |
+| 12 | [172928 · 공원 산책](src/Simulation/Sol_172928.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/172928) |                        |
+| 13 | [250137 · \[PCCP 기출문제\] 1번 / 붕대 감기](src/Simulation/Sol_250137.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/250137) |                        |
+| 14 | [258712 · 가장 많이 받은 선물](src/Simulation/Sol_258712.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258712) |                        |
+| 15 | [340199 · \[PCCE 기출문제\] 9번 / 지폐 접기](src/Simulation/Sol_340199.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340199) |                        |
+| 16 | [340213 · \[PCCP 기출문제\] 1번 / 동영상 재생기](src/Simulation/Sol_340213.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340213) |                        |
+| 17 | [388351 · 유연근무제](src/Simulation/Sol_388351.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388351) |                        |
+| 18 | [389478 · 택배 상자 꺼내기](src/Simulation/Sol_389478.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/389478) |                        |
+| 19 | [468374 · 카카오 앱 정리하기](src/Simulation/Sol_468374.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468374) | 큐로 연쇄 충돌 처리 · 순환 좌표 이동 |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
