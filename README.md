@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-176-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-177-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -24,7 +24,7 @@
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
 | [Greedy](#greedy) | 탐욕법 | 12 |
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 13 |
-| [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 3 |
+| [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 4 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 6 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
 | [BinarySearch](#binarysearch) | 이분 탐색 | 2 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
-| **합계** | **169개 문제 · 중복 풀이 포함** | **176** |
+| **합계** | **170개 문제 · 중복 풀이 포함** | **177** |
 
 ---
 
@@ -239,6 +239,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 01 | [1844 · 게임 맵 최단거리](src/BFS/Sol_1844.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/1844) |  |
 | 02 | [154538 · 숫자 변환하기](src/BFS/Sol_154538.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154538) |  |
 | 03 | [154540 · 무인도 여행](src/BFS/Sol_154540.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | 리스트로 연결 영역 탐색 |
+| 04 | [159993 · 미로 탈출](src/BFS/Sol_159993.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/159993) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
