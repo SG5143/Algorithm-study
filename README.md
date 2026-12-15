@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-178-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-179-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -29,12 +29,12 @@
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
 | [BinarySearch](#binarysearch) | 이분 탐색 | 3 |
 | [TwoPointers](#twopointers) | 투 포인터 | 1 |
-| [BruteForce](#bruteforce) | 완전 탐색 | 7 |
+| [BruteForce](#bruteforce) | 완전 탐색 | 8 |
 | [Recursion](#recursion) | 재귀 | 1 |
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 20 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
-| **합계** | **171개 문제 · 중복 풀이 포함** | **178** |
+| **합계** | **172개 문제 · 중복 풀이 포함** | **179** |
 
 ---
 
@@ -305,6 +305,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 05 | [131701 · 연속 부분 수열 합의 개수](src/BruteForce/Sol_131701.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/131701) |  |
 | 06 | [131705 · 삼총사](src/BruteForce/Sol_131705.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/131705) |  |
 | 07 | [340198 · \[PCCE 기출문제\] 10번 / 공원](src/BruteForce/Sol_340198.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340198) |  |
+| 08 | [388352 · 비밀 코드 해독](src/BruteForce/Sol_388352.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388352) | 완전탐색 |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
