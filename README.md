@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-180-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-181-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -20,7 +20,7 @@
 | [Hash](#hash) | Map · Set · 빈도 집계 | 20 |
 | [Stack](#stack) | 스택 · 단조 스택 | 10 |
 | [Queue](#queue) | 큐 · 순차 처리 · 캐시 | 6 |
-| [Heap](#heap) | 우선순위 큐 | 3 |
+| [Heap](#heap) | 우선순위 큐 | 4 |
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
 | [Greedy](#greedy) | 탐욕법 | 12 |
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 13 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 21 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
-| **합계** | **173개 문제 · 중복 풀이 포함** | **180** |
+| **합계** | **174개 문제 · 중복 풀이 포함** | **181** |
 
 ---
 
@@ -159,11 +159,12 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 
 우선순위 큐 · [폴더 열기](src/Heap/)
 
-| # | Problem | 원문 | Note |
-| :---: | :--- | :---: | :--- |
-| 01 | [42626 · 더 맵게](src/Heap/Sol_42626.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42626) |  |
-| 02 | [42627 · 디스크 컨트롤러](src/Heap/Sol_42627.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42627) |  |
+| # | Problem | 원문 | Note            |
+| :---: | :--- | :---: |:----------------|
+| 01 | [42626 · 더 맵게](src/Heap/Sol_42626.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42626) |                 |
+| 02 | [42627 · 디스크 컨트롤러](src/Heap/Sol_42627.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42627) |                 |
 | 03 | [138477 · 명예의 전당 (1)](src/Heap/Sol_138477.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/138477) | 최소 힙으로 상위 k개 유지 |
+| 04 | [155651 · 호텔 대실](src/Heap/Sol_155651.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/155651) | 우선순위큐           |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
