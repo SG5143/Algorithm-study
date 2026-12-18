@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-181-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-182-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -15,7 +15,7 @@
 
 | 유형 | 학습 키워드 | 파일 수 |
 | :--- | :--- | ---: |
-| [Array](#array) | 배열 순회 · 탐색 · 행렬 연산 | 15 |
+| [Array](#array) | 배열 순회 · 탐색 · 행렬 연산 | 16 |
 | [String](#string) | 문자열 처리 · 파싱 | 21 |
 | [Hash](#hash) | Map · Set · 빈도 집계 | 20 |
 | [Stack](#stack) | 스택 · 단조 스택 | 10 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 21 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
-| **합계** | **174개 문제 · 중복 풀이 포함** | **181** |
+| **합계** | **175개 문제 · 중복 풀이 포함** | **182** |
 
 ---
 
@@ -57,8 +57,9 @@
 | 11 | [77484 · 로또의 최고 순위와 최저 순위](src/Array/Sol_77484.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/77484) |  |
 | 12 | [86051 · 없는 숫자 더하기](src/Array/Sol_86051.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86051) |  |
 | 13 | [87390 · n^2 배열 자르기](src/Array/Sol_87390.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87390) |  |
-| 14 | [161990 · 바탕화면 정리](src/Array/Sol_161990.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/161990) |  |
-| 15 | [250125 · \[PCCE 기출문제\] 9번 / 이웃한 칸](src/Array/Sol_250125.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/250125) |  |
+| 14 | [152996 · 시소 짝꿍](src/Array/Sol_152996.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/152996) |  |
+| 15 | [161990 · 바탕화면 정리](src/Array/Sol_161990.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/161990) |  |
+| 16 | [250125 · \[PCCE 기출문제\] 9번 / 이웃한 칸](src/Array/Sol_250125.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/250125) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
