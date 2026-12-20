@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-182-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-183-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -32,9 +32,9 @@
 | [BruteForce](#bruteforce) | 완전 탐색 | 8 |
 | [Recursion](#recursion) | 재귀 | 1 |
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
-| [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 21 |
+| [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 22 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
-| **합계** | **175개 문제 · 중복 풀이 포함** | **182** |
+| **합계** | **176개 문제 · 중복 풀이 포함** | **183** |
 
 ---
 
@@ -355,11 +355,12 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 14 | [84512 · 모음 사전](src/Math/Sol_84512.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/84512) | 자리별 가중치 계산 |
 | 15 | [87389 · 나머지가 1이 되는 수 찾기](src/Math/Sol_87389.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87389) |  |
 | 16 | [92335 · k진수에서 소수 개수 구하기](src/Math/Sol_92335.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/92335) |  |
-| 17 | [136798 · 기사단원의 무기](src/Math/Sol_136798.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/136798) |  |
-| 18 | [181187 · 두 원 사이의 정수 쌍](src/Math/Sol_181187.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/181187) |  |
-| 19 | [340205 · \[PCCE 기출문제\] 4번 / 저축](src/Math/Sol_340205.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340205) |  |
-| 20 | [340206 · \[PCCE 기출문제\] 3번 / 수 나누기](src/Math/Sol_340206.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340206) |  |
-| 21 | [468371 · 노란불 신호등](src/Math/Sol_468371.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | GCD·LCM으로 반복 주기 계산 + 시간 완전 탐색 |
+| 17 | [135807 · 숫자 카드 나누기](src/Math/Sol_135807.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/135807) |  |
+| 18 | [136798 · 기사단원의 무기](src/Math/Sol_136798.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/136798) |  |
+| 19 | [181187 · 두 원 사이의 정수 쌍](src/Math/Sol_181187.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/181187) |  |
+| 20 | [340205 · \[PCCE 기출문제\] 4번 / 저축](src/Math/Sol_340205.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340205) |  |
+| 21 | [340206 · \[PCCE 기출문제\] 3번 / 수 나누기](src/Math/Sol_340206.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340206) |  |
+| 22 | [468371 · 노란불 신호등](src/Math/Sol_468371.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | GCD·LCM으로 반복 주기 계산 + 시간 완전 탐색 |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
