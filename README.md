@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-183-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-184-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -25,7 +25,7 @@
 | [Greedy](#greedy) | 탐욕법 | 12 |
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 13 |
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 4 |
-| [DP](#dp) | 동적 계획법 · 트리 DP | 6 |
+| [DP](#dp) | 동적 계획법 · 트리 DP | 7 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
 | [BinarySearch](#binarysearch) | 이분 탐색 | 3 |
 | [TwoPointers](#twopointers) | 투 포인터 | 1 |
@@ -34,7 +34,7 @@
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
 | [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 22 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
-| **합계** | **176개 문제 · 중복 풀이 포함** | **183** |
+| **합계** | **177개 문제 · 중복 풀이 포함** | **184** |
 
 ---
 
@@ -255,8 +255,9 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 02 | [12913 · 땅따먹기](src/DP/Sol_12913.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12913) |  |
 | 03 | [12914 · 멀리 뛰기](src/DP/Sol_12914.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12914) |  |
 | 04 | [12945 · 피보나치 수](src/DP/Sol_12945.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12945) |  |
-| 05 | [43105 · 정수 삼각형](src/DP/Sol_43105.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43105) | 아래에서 위로 DP |
-| 06 | [133500 · 등대](src/DP/Sol_133500.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/133500) | DFS + 트리 DP |
+| 05 | [12978 · 배달](src/DP/Sol_12978.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12978) |  |
+| 06 | [43105 · 정수 삼각형](src/DP/Sol_43105.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43105) | 아래에서 위로 DP |
+| 07 | [133500 · 등대](src/DP/Sol_133500.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/133500) | DFS + 트리 DP |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
