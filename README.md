@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-185-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-186-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
@@ -27,7 +27,7 @@
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 4 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 7 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
-| [BinarySearch](#binarysearch) | 이분 탐색 | 3 |
+| [BinarySearch](#binarysearch) | 이분 탐색 | 4 |
 | [TwoPointers](#twopointers) | 투 포인터 | 1 |
 | [BruteForce](#bruteforce) | 완전 탐색 | 8 |
 | [Recursion](#recursion) | 재귀 | 1 |
@@ -281,8 +281,9 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | # | Problem | 원문 | Note |
 | :---: | :--- | :---: | :--- |
 | 01 | [86053 · 금과 은 운반하기](src/BinarySearch/Sol_86053.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86053) | 매개변수 탐색 |
-| 02 | [468372 · 리프 노드 수 최대화](src/BinarySearch/Sol_468372_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) | 2분배 깊이 열거 + 3분배로 넘길 노드 수 이분 탐색 · [DFS 풀이](src/DFS/Sol_468372.java) |
-| 03 | [468379 · 선인장 숨기기](src/BinarySearch/Sol_468379.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468379) |  |
+| 02 | [340212 · \[PCCP 기출문제\] 2번 / 퍼즐 게임 챌린지](src/BinarySearch/Sol_340212.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340212) |  |
+| 03 | [468372 · 리프 노드 수 최대화](src/BinarySearch/Sol_468372_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) | 2분배 깊이 열거 + 3분배로 넘길 노드 수 이분 탐색 · [DFS 풀이](src/DFS/Sol_468372.java) |
+| 04 | [468379 · 선인장 숨기기](src/BinarySearch/Sol_468379.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468379) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
