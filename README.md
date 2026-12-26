@@ -3,10 +3,10 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-186-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-187-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
-코딩테스트 문제를 풀고, 알고리즘과 자료구조별로 기록하는 저장소입니다.
+코딩테스트 문제를 풀고 기록하는 저장소입니다.
 
 🔍 **문제명**을 클릭하면 Java 코드를, **문제**를 클릭하면 문제 원문을 볼 수 있습니다.<br>
 ⌨️ `Ctrl + F` / `⌘ + F`로 문제 번호나 이름을 검색할 수 있습니다.  
@@ -24,7 +24,7 @@
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
 | [Greedy](#greedy) | 탐욕법 | 12 |
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 13 |
-| [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 4 |
+| [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 5 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 7 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
 | [BinarySearch](#binarysearch) | 이분 탐색 | 4 |
@@ -243,6 +243,7 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 02 | [154538 · 숫자 변환하기](src/BFS/Sol_154538.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154538) |  |
 | 03 | [154540 · 무인도 여행](src/BFS/Sol_154540.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | 리스트로 연결 영역 탐색 |
 | 04 | [159993 · 미로 탈출](src/BFS/Sol_159993.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/159993) |  |
+| 05 | [169199 · 리코쳇 로봇](src/BFS/Sol_169199.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/169199) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
