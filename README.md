@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-187-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-189-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고 기록하는 저장소입니다.
@@ -20,13 +20,13 @@
 | [Hash](#hash) | Map · Set · 빈도 집계 | 20 |
 | [Stack](#stack) | 스택 · 단조 스택 | 10 |
 | [Queue](#queue) | 큐 · 순차 처리 · 캐시 | 6 |
-| [Heap](#heap) | 우선순위 큐 | 4 |
+| [Heap](#heap) | 우선순위 큐 | 5 |
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
 | [Greedy](#greedy) | 탐욕법 | 12 |
 | [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 13 |
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 5 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 7 |
-| [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 3 |
+| [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 4 |
 | [BinarySearch](#binarysearch) | 이분 탐색 | 4 |
 | [TwoPointers](#twopointers) | 투 포인터 | 1 |
 | [BruteForce](#bruteforce) | 완전 탐색 | 8 |
@@ -166,7 +166,8 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 01 | [42626 · 더 맵게](src/Heap/Sol_42626.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42626) |                 |
 | 02 | [42627 · 디스크 컨트롤러](src/Heap/Sol_42627.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42627) |                 |
 | 03 | [138477 · 명예의 전당 (1)](src/Heap/Sol_138477.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/138477) | 최소 힙으로 상위 k개 유지 |
-| 04 | [155651 · 호텔 대실](src/Heap/Sol_155651.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/155651) | 우선순위큐           |
+| 04 | [142085 · 디펜스 게임 (정답)](src/Heap/Sol_142085.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/142085) | [오답 코드](src/Tree/Sol_142085_fail.java) |
+| 05 | [155651 · 호텔 대실](src/Heap/Sol_155651.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/155651) | 우선순위큐           |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
@@ -271,7 +272,8 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | :---: | :--- | :---: | :--- |
 | 01 | [42628 · 이중우선순위큐](src/Tree/Sol_42628.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42628) | TreeMap으로 최솟값·최댓값 및 중복 개수 관리 |
 | 02 | [42892 · 길 찾기 게임](src/Tree/Sol_42892.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/42892) |  |
-| 03 | [150367 · 표현 가능한 이진트리](src/Tree/Sol_150367.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/150367) |  |
+| 03 | [142085 · 디펜스 게임 (오답)](src/Tree/Sol_142085_fail.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/142085) | [정답 코드](src/Heap/Sol_142085.java) |
+| 04 | [150367 · 표현 가능한 이진트리](src/Tree/Sol_150367.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/150367) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
