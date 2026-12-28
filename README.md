@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-189-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-190-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고 기록하는 저장소입니다.
@@ -23,7 +23,7 @@
 | [Heap](#heap) | 우선순위 큐 | 5 |
 | [Sorting](#sorting) | 정렬 · 사용자 정의 비교 | 11 |
 | [Greedy](#greedy) | 탐욕법 | 12 |
-| [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 13 |
+| [DFS](#dfs) | 깊이 우선 탐색 · 백트래킹 | 14 |
 | [BFS](#bfs) | 너비 우선 탐색 · 최단 거리 | 5 |
 | [DP](#dp) | 동적 계획법 · 트리 DP | 7 |
 | [Tree](#tree) | 트리 구성 · 검증 · 정렬 맵 | 4 |
@@ -223,14 +223,15 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 | 03 | [43105 · 정수 삼각형](src/DFS/Sol_43105_X.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43105) | DFS로 모든 경로 탐색 · 비교 풀이 |
 | 04 | [43165 · 타겟 넘버](src/DFS/Sol_43165.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | DFS                   |
 | 05 | [43165 · 타겟 넘버](src/DFS/Sol_43165_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/43165) | DFS · 재귀 반환값 합산       |
-| 06 | [86971 · 전력망을 둘로 나누기](src/DFS/Sol_86971.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86971) |                       |
-| 07 | [87946 · 피로도](src/DFS/Sol_87946.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87946) |                       |
-| 08 | [154540 · 무인도 여행](src/DFS/Sol_154540_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | DFS로 연결 영역 탐색         |
-| 09 | [258709 · 주사위 고르기](src/DFS/Sol_258709.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258709) | 조합 탐색 + 이분 탐색         |
-| 10 | [388353 · 지게차와 크레인](src/DFS/Sol_388353.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388353) |                       |
-| 11 | [468372 · 리프 노드 수 최대화](src/DFS/Sol_468372.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) | DFS · [다른 풀이](src/BinarySearch/Sol_468372_1.java) |
-| 12 | [468373 · 바이러스 파이프](src/DFS/Sol_468373.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468373) | DFS로 파이프 종류 선택 순서 탐색 + BFS로 감염 확산 |
-| 13 | [468377 · 힌트 스테이지](src/DFS/Sol_468377.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468377) |  |
+| 06 | [72411 · 메뉴 리뉴얼](src/DFS/Sol_72411.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/72411) |  |
+| 07 | [86971 · 전력망을 둘로 나누기](src/DFS/Sol_86971.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/86971) |                       |
+| 08 | [87946 · 피로도](src/DFS/Sol_87946.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87946) |                       |
+| 09 | [154540 · 무인도 여행](src/DFS/Sol_154540_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) | DFS로 연결 영역 탐색         |
+| 10 | [258709 · 주사위 고르기](src/DFS/Sol_258709.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/258709) | 조합 탐색 + 이분 탐색         |
+| 11 | [388353 · 지게차와 크레인](src/DFS/Sol_388353.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/388353) |                       |
+| 12 | [468372 · 리프 노드 수 최대화](src/DFS/Sol_468372.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468372) | DFS · [다른 풀이](src/BinarySearch/Sol_468372_1.java) |
+| 13 | [468373 · 바이러스 파이프](src/DFS/Sol_468373.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468373) | DFS로 파이프 종류 선택 순서 탐색 + BFS로 감염 확산 |
+| 14 | [468377 · 힌트 스테이지](src/DFS/Sol_468377.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468377) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
