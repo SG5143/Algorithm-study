@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-190-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-191-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고 기록하는 저장소입니다.
@@ -32,7 +32,7 @@
 | [BruteForce](#bruteforce) | 완전 탐색 | 8 |
 | [Recursion](#recursion) | 재귀 | 1 |
 | [BitManipulation](#bitmanipulation) | 비트 연산 | 3 |
-| [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 22 |
+| [Math](#math) | 수학 · 소수 · 약수 · 진법 변환 | 23 |
 | [Simulation](#simulation) | 규칙 구현 · 상태 변화 시뮬레이션 | 19 |
 | **합계** | **177개 문제 · 중복 풀이 포함** | **184** |
 
@@ -346,28 +346,29 @@ Map · Set · 빈도 집계 · [폴더 열기](src/Hash/)
 
 | # | Problem | 원문 | Note |
 | :---: | :--- | :---: | :--- |
-| 01 | [12912 · 두 정수 사이의 합](src/Math/Sol_12912.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12912) |  |
-| 02 | [12921 · 소수 찾기](src/Math/Sol_12921.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12921) | 에라토스테네스의 체 |
-| 03 | [12928 · 약수의 합](src/Math/Sol_12928.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12928) |  |
-| 04 | [12931 · 자릿수 더하기](src/Math/Sol_12931.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12931) |  |
-| 05 | [12934 · 정수 제곱근 판별](src/Math/Sol_12934.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12934) |  |
-| 06 | [12937 · 짝수와 홀수](src/Math/Sol_12937.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12937) |  |
-| 07 | [12940 · 최대공약수와 최소공배수](src/Math/Sol_12940.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12940) |  |
-| 08 | [12947 · 하샤드 수](src/Math/Sol_12947.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12947) |  |
-| 09 | [12953 · N개의 최소공배수](src/Math/Sol_12953.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12953) | 배수 완전 탐색 |
-| 10 | [12953 · N개의 최소공배수](src/Math/Sol_12953_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12953) | 유클리드 호제법 |
-| 11 | [68935 · 3진법 뒤집기](src/Math/Sol_68935.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/68935) |  |
-| 12 | [77884 · 약수의 개수와 덧셈](src/Math/Sol_77884.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/77884) |  |
-| 13 | [82612 · 부족한 금액 계산하기](src/Math/Sol_82612.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/82612) |  |
-| 14 | [84512 · 모음 사전](src/Math/Sol_84512.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/84512) | 자리별 가중치 계산 |
-| 15 | [87389 · 나머지가 1이 되는 수 찾기](src/Math/Sol_87389.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87389) |  |
-| 16 | [92335 · k진수에서 소수 개수 구하기](src/Math/Sol_92335.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/92335) |  |
-| 17 | [135807 · 숫자 카드 나누기](src/Math/Sol_135807.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/135807) |  |
-| 18 | [136798 · 기사단원의 무기](src/Math/Sol_136798.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/136798) |  |
-| 19 | [181187 · 두 원 사이의 정수 쌍](src/Math/Sol_181187.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/181187) |  |
-| 20 | [340205 · \[PCCE 기출문제\] 4번 / 저축](src/Math/Sol_340205.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340205) |  |
-| 21 | [340206 · \[PCCE 기출문제\] 3번 / 수 나누기](src/Math/Sol_340206.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340206) |  |
-| 22 | [468371 · 노란불 신호등](src/Math/Sol_468371.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | GCD·LCM으로 반복 주기 계산 + 시간 완전 탐색 |
+| 01 | [12899 · 124 나라의 숫자](src/Math/Sol_12899.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12899) |  |
+| 02 | [12912 · 두 정수 사이의 합](src/Math/Sol_12912.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12912) |  |
+| 03 | [12921 · 소수 찾기](src/Math/Sol_12921.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12921) | 에라토스테네스의 체 |
+| 04 | [12928 · 약수의 합](src/Math/Sol_12928.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12928) |  |
+| 05 | [12931 · 자릿수 더하기](src/Math/Sol_12931.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12931) |  |
+| 06 | [12934 · 정수 제곱근 판별](src/Math/Sol_12934.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12934) |  |
+| 07 | [12937 · 짝수와 홀수](src/Math/Sol_12937.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12937) |  |
+| 08 | [12940 · 최대공약수와 최소공배수](src/Math/Sol_12940.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12940) |  |
+| 09 | [12947 · 하샤드 수](src/Math/Sol_12947.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12947) |  |
+| 10 | [12953 · N개의 최소공배수](src/Math/Sol_12953.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12953) | 배수 완전 탐색 |
+| 11 | [12953 · N개의 최소공배수](src/Math/Sol_12953_1.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12953) | 유클리드 호제법 |
+| 12 | [68935 · 3진법 뒤집기](src/Math/Sol_68935.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/68935) |  |
+| 13 | [77884 · 약수의 개수와 덧셈](src/Math/Sol_77884.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/77884) |  |
+| 14 | [82612 · 부족한 금액 계산하기](src/Math/Sol_82612.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/82612) |  |
+| 15 | [84512 · 모음 사전](src/Math/Sol_84512.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/84512) | 자리별 가중치 계산 |
+| 16 | [87389 · 나머지가 1이 되는 수 찾기](src/Math/Sol_87389.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/87389) |  |
+| 17 | [92335 · k진수에서 소수 개수 구하기](src/Math/Sol_92335.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/92335) |  |
+| 18 | [135807 · 숫자 카드 나누기](src/Math/Sol_135807.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/135807) |  |
+| 19 | [136798 · 기사단원의 무기](src/Math/Sol_136798.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/136798) |  |
+| 20 | [181187 · 두 원 사이의 정수 쌍](src/Math/Sol_181187.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/181187) |  |
+| 21 | [340205 · \[PCCE 기출문제\] 4번 / 저축](src/Math/Sol_340205.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340205) |  |
+| 22 | [340206 · \[PCCE 기출문제\] 3번 / 수 나누기](src/Math/Sol_340206.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/340206) |  |
+| 23 | [468371 · 노란불 신호등](src/Math/Sol_468371.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/468371) | GCD·LCM으로 반복 주기 계산 + 시간 완전 탐색 |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
