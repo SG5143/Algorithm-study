@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Language-Java-007396?logo=openjdk&logoColor=white)
 ![Last Commit](https://img.shields.io/github/last-commit/SG5143/Algorithm-study?label=last%20commit)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/SG5143/Algorithm-study?label=commits)
-![Solutions](https://img.shields.io/badge/Solution%20Files-191-2ea44f)
+![Solutions](https://img.shields.io/badge/Solution%20Files-192-2ea44f)
 ![Categories](https://img.shields.io/badge/Categories-19-8250df)
 
 코딩테스트 문제를 풀고 기록하는 저장소입니다.
@@ -16,7 +16,7 @@
 | 유형 | 학습 키워드 | 파일 수 |
 | :--- | :--- | ---: |
 | [Array](#array) | 배열 순회 · 탐색 · 행렬 연산 | 16 |
-| [String](#string) | 문자열 처리 · 파싱 | 22 |
+| [String](#string) | 문자열 처리 · 파싱 | 23 |
 | [Hash](#hash) | Map · Set · 빈도 집계 | 20 |
 | [Stack](#stack) | 스택 · 단조 스택 | 10 |
 | [Queue](#queue) | 큐 · 순차 처리 · 캐시 | 6 |
@@ -80,17 +80,18 @@
 | 09 | [12948 · 핸드폰 번호 가리기](src/String/Sol_12948.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12948) |  |
 | 10 | [12951 · JadenCase 문자열 만들기](src/String/Sol_12951.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/12951) |  |
 | 11 | [17682 · \[1차\] 다트 게임](src/String/Sol_17682.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/17682) |  |
-| 12 | [17687 · \[3차\] n진수 게임](src/String/Sol_17687.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/17687) |  |
-| 13 | [49993 · 스킬트리](src/String/Sol_49993.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/49993) |  |
-| 14 | [60057 · 문자열 압축](src/String/Sol_60057.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/60057) |  |
-| 15 | [70129 · 이진 변환 반복하기](src/String/Sol_70129.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/70129) |  |
-| 16 | [72410 · 신규 아이디 추천](src/String/Sol_72410.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/72410) |  |
-| 17 | [81301 · 숫자 문자열과 영단어](src/String/Sol_81301.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/81301) |  |
-| 18 | [133499 · 옹알이 (2)](src/String/Sol_133499.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/133499) |  |
-| 19 | [134240 · 푸드 파이트 대회](src/String/Sol_134240.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/134240) |  |
-| 20 | [140108 · 문자열 나누기](src/String/Sol_140108.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/140108) |  |
-| 21 | [147355 · 크기가 작은 부분문자열](src/String/Sol_147355.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/147355) |  |
-| 22 | [155652 · 둘만의 암호](src/String/Sol_155652.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/155652) |  |
+| 12 | [17683 · \[3차\] 방금그곡](src/String/Sol_17683.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/17683) |  |
+| 13 | [17687 · \[3차\] n진수 게임](src/String/Sol_17687.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/17687) |  |
+| 14 | [49993 · 스킬트리](src/String/Sol_49993.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/49993) |  |
+| 15 | [60057 · 문자열 압축](src/String/Sol_60057.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/60057) |  |
+| 16 | [70129 · 이진 변환 반복하기](src/String/Sol_70129.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/70129) |  |
+| 17 | [72410 · 신규 아이디 추천](src/String/Sol_72410.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/72410) |  |
+| 18 | [81301 · 숫자 문자열과 영단어](src/String/Sol_81301.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/81301) |  |
+| 19 | [133499 · 옹알이 (2)](src/String/Sol_133499.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/133499) |  |
+| 20 | [134240 · 푸드 파이트 대회](src/String/Sol_134240.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/134240) |  |
+| 21 | [140108 · 문자열 나누기](src/String/Sol_140108.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/140108) |  |
+| 22 | [147355 · 크기가 작은 부분문자열](src/String/Sol_147355.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/147355) |  |
+| 23 | [155652 · 둘만의 암호](src/String/Sol_155652.java) | [문제](https://school.programmers.co.kr/learn/courses/30/lessons/155652) |  |
 
 [↑ 유형별 바로가기](#-유형별-바로가기)
 
